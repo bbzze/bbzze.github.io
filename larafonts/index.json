@@ -5,12 +5,12 @@
   "fonts": [
     {
       "name": "MinecraftDefaultUniformBMP-Regular",
-      "url": "",
+      "url": "https://github.com/bbzze/bbzze.github.io/raw/refs/heads/main/larafonts/MinecraftDefaultUniformBMP-Regular_patched.ttf",
       "format": "truetype"
     },
     {
       "name": "MinecraftDefaultUniformBMP-Italic",
-      "url": "",
+      "url": "https://raw.githubusercontent.com/bbzze/bbzze.github.io/refs/heads/main/larafonts/MinecraftDefaultUniformBMP-Italic_patched.ttf",
       "format": "truetype"
     }
   ]
