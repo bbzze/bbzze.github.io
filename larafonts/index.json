@@ -5,7 +5,7 @@
   "fonts": [
     {
       "name": "MinecraftDefault-Regular",
-      "url": "https://github.com/bbzze/bbzze.github.io/raw/refs/heads/main/larafonts/MinecraftDefault_patched.ttf",
+      "url": "https://raw.githubusercontent.com/bbzze/bbzze.github.io/refs/heads/main/larafonts/MinecraftDefault-Regular_patched.ttf",
       "format": "truetype"
     },
     {
