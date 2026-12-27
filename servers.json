@@ -7,8 +7,8 @@
     },
     {
       "name": "iloader",
-      "address": "https://ani.iloader.app"
-      "kind":2
+      "address": "https://ani.iloader.app",
+      "kind": 2
     },
     {
       "name": "SideStore (.app)",
