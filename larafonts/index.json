@@ -1,0 +1,17 @@
+{
+  "repo_name": "My fonts",
+  "repo_author": "bbzze",
+  "repo_icon": "https://github.com/rooootdev.png",
+  "fonts": [
+    {
+      "name": "MinecraftDefaultUniformBMP-Regular",
+      "url": "",
+      "format": "truetype"
+    },
+    {
+      "name": "MinecraftDefaultUniformBMP-Italic",
+      "url": "",
+      "format": "truetype"
+    }
+  ]
+}
