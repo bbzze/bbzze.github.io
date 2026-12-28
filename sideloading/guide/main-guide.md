@@ -1,4 +1,4 @@
-
+﻿
 # Getting Started on iOS Sideloading (markdown edition) (WIP)
 This took me so long to START making, maybe like 10000x longer than actually writing and researching for it lol
 
@@ -20,7 +20,7 @@ Remember to have your [loopback VPN](#prerequisites) enabled.
 ``` curl -fsSL https://raw.githubusercontent.com/FrizzleM/siboot/main/ashell/install.sh | sh ```
 >After downloading once, you can just type siboot in the terminal to open it again instead of pasting the entire curl command.
 
-### Inside siboot, you can either use it as your sideloader or use it to install SideStore, SideInstaller, or LiveContainer. This guide will use SideStore since it is what’s most commonly used.
+### Inside siboot, you can either use it as your sideloader or use it to install [SideStore](./sidestore.md), [SideInstaller](./sideinstaller.md),or [LiveContainer](./livecontainer.md). This guide will use SideStore since it is what’s most commonly used.
 
 3. Once siboot opens, under Install, tap the app picker and select SideStore.
 4. Tap “Install SideStore” to get started with actually installing it. MAKE SURE TO INSTALL THE NIGHTLY VERSION TO GET FIXES FOR RECENT BUGS OR ISSUES!!!!
@@ -36,7 +36,9 @@ After that and some waiting, SideStore should now be in your device. To actually
 Go to Settings > General > VPN & Device Management > (the email you used to sideload), and tap “Trust.
 
 ## iOS 26 and Below
-1. 
+
+1. iloader
+2. boom bangggg
 
 ## Things to know
 
@@ -64,7 +66,7 @@ ___
 
 Yes.
 
-Technically this is what [LiveContainer](./livecontainer) is for. If you are looking for a bypass in the literal sense:
+Technically this is what [LiveContainer](./livecontainer.md) is for. If you are looking for a bypass in the literal sense:
 
 - [SparseBox/SparseRestore (iOS 17 - 18.1b4)](https://github.com/khanhduytran0/SparseBox/releases/)
 - [lara (DarkSword) (iOS 17 - 18.7.1, 26.0.x)](https://github.com/rooootdev/lara)

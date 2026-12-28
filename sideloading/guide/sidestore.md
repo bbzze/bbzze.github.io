@@ -13,14 +13,14 @@ Tried and tested, and my personal favorite simply because I’m used to it. Side
 Follow the onboarding guide, which goes in this order:
 
 1. Setting the pairing file
-2. Setting up the loopback VPN
+2. Checking for a loopback VPN
 3. Signing in with your Apple Account
 
 When prompted to resign SideStore with its own certificate, just do it. It prevents you from being unable to refresh it.
 
 ## Sideloading with SideStore
 
-Remember to have your [loopback VPN](./main-guide#prerequisites) enabled.
+Remember to have your [loopback VPN](./main-guide.md#prerequisites) enabled.
 
 1. Go to “My Apps’
 2. Press the + icon and choose which method

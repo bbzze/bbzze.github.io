@@ -10,4 +10,4 @@
 
 ## Installing with LiveContainer
 
->[Do note that using SideStore in LiveContainer is exactly the same as just standalone SideStore.](./sidestore)
+>[Do note that using SideStore in LiveContainer is exactly the same as just standalone SideStore.](./sidestore.md)
