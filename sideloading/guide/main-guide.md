@@ -44,11 +44,11 @@ Go to Settings > General > VPN & Device Management > (the email you used to side
 
 ### Enabling Developer Mode
 
-### iOS 27
+ **iOS 27**
 1. Go to Settings App
 2. Privacy & Security > Developer Mode > Enable it, restart device, and confirm by entering the passcode/password.
 
-### iOS 26 and Below
+**iOS 26 and Below**
 1. Pair with a device or attempt to open a sideloaded app
 2. Go to Settings App
 3. Privacy & Security > Developer Mode > Enable it, restart device, and confirm by entering the passcode/password.
@@ -77,4 +77,4 @@ Do note that darksword and terminus are kernel exploits and may fucking oblitera
 
 Remember that free dev certificates have a limit of 10 app IDs. If you wish to go beyond that, it’s time to make alt accounts.
 ___
-###### 🌙
+🌙
