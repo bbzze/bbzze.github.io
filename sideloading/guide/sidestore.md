@@ -1,6 +1,5 @@
-﻿# SideStore (WIP)
-
-Tried and tested, and my personal favorite simply because I’m used to it. SideStore allows you to:
+# SideStore
+***SideStore is an untethered, community driven alternative app store for non-jailbroken iOS devices***
 - Sideload and manage sideloaded apps
 - Modify info.plist and bundle id before installing apps
 - Import sources from developers for direct download and installs
@@ -23,8 +22,10 @@ When prompted to resign SideStore with its own certificate, just do it. It preve
 Remember to have your [loopback VPN](./main-guide.md#prerequisites) enabled.
 
 1. Go to “My Apps’
-2. Press the + icon and choose which method
+2. Tap the + icon and choose which method
 	>”Choose from Files” for .ipa files in your Files app
 	>”Install from URL” for direct download from a download link
-3. Press “Install”
-4. When asked about extensions, press “Use Main Profile” to save up on precious App IDs.
+3. Tap “Install”
+4. When asked about extensions, tap “Use Main Profile” to save up on precious App IDs.
+___
+🌙

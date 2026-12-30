@@ -1,11 +1,13 @@
-﻿
-# Getting Started on iOS Sideloading (markdown edition) (WIP)
+
+# Getting Started on iOS Sideloading (markdown edition)
 This took me so long to START making, maybe like 10000x longer than actually writing and researching for it lol
 
 Before anything, please check if your device + OS version supports TrollStore (iOS 17.0 and below). If they do, just use that instead. It’s infinitely better. This guide is meant for those who can’t get TrollStore. [Click here for the TrollStore guide.](https://ios.cfw.guide/installing-trollstore/)
 
+SideStore is currently broken. There is a fix, but has a chance of getting your account blocked by Apple. Right now I suggest using siboot.
+
 ## Prerequisites
-- An apple account
+- An Apple Account
 - A Windows/Mac/Linux/Android device [(iOS 26 and below)](#ios-26-and-below)
 - [WireGuard from the App Store](https://apps.apple.com/app/id1441195209) (default choice for the loopback VPN)
 	>To use WireGuard, download and import [this config](https://sideinstaller.net/assets/Loopback.conf)
@@ -25,7 +27,7 @@ Remember to have your [loopback VPN](#prerequisites) enabled.
 3. Once siboot opens, under Install, tap the app picker and select SideStore.
 4. Tap “Install SideStore” to get started with actually installing it. MAKE SURE TO INSTALL THE NIGHTLY VERSION TO GET FIXES FOR RECENT BUGS OR ISSUES!!!!
 5. Follow the instructions titled “Pair this iPhone” in siboot. Tap “Start pairing” to start the process. (dont worry a window will show up telling you what to do)
-	> 1.  Tap Start pairing, then open Settings › Privacy & Security › Developer Mode.
+	>1.  Tap Start pairing, then open Settings › Privacy & Security › Developer Mode.
 	>2.  Tap Pair with siboot at the bottom.
 	>3.  Enter your passcode, then siboot's code.
 	>4.  Come back to a-Shell.
@@ -37,8 +39,24 @@ Go to Settings > General > VPN & Device Management > (the email you used to side
 
 ## iOS 26 and Below
 
-1. iloader
-2. boom bangggg
+Windows and Linux have some prerequisites:
+
+- Your Windows device requires [iTunes](https://github.com/nab138/iloader/releases/latest/download/iloader-windows-x64.msi) to be installed
+- Your Linux device requires usbmuxd to be installed (it’s probably already preinstalled with your distro but just check)
+
+1. Download and install [iloader](https://iloader.app) here.
+	>Remember to chmod +x if using the AppImage
+2. Open iloader and sign into your Apple Account.
+3. Check if your device is found in iloader.
+	>Make sure iTunes is open when using Windows
+	>Make sure usbmuxd is enabled in when using Linux
+	>The device must be connected via cable
+4. In iloader, click “SideStore (Nightly)” in the Installers section
+5. Create a pairing file and place it into SideStore with iloader by going to “Manage Pairing File” (Ctrl+P)
+
+After that and some waiting, SideStore should now be in your device. To actually open it and the future apps you sideload, you have to trust your developer account first.
+
+Go to Settings > General > VPN & Device Management > (the email you used to sideload), and tap “Trust.
 
 ## Things to know
 
@@ -58,7 +76,7 @@ ___
 
 Because Apple said so.
 
-SideStore and SideInstaller have shortcuts to refresh your apps before they expire. It’s best to automate these to connect to your loopback VPN **THEN** refresh the apps at least once every 6 days (personally I do every day).
+SideStore, SideInstaller, and LC+SS have shortcuts to refresh your apps before they expire. It’s best to automate these to connect to your loopback VPN **THEN** refresh the apps at least once every 6 days (personally I make it do every day).
 
 ___
 
