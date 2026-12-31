@@ -27,5 +27,6 @@ Remember to have your [loopback VPN](./main-guide.md#prerequisites) enabled.
 	>”Install from URL” for direct download from a download link
 3. Tap “Install”
 4. When asked about extensions, tap “Use Main Profile” to save up on precious App IDs.
+
 ___
 🌙
