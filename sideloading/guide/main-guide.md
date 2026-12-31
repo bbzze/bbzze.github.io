@@ -8,7 +8,7 @@ Before anything, please check if your device + OS version supports TrollStore (i
 SideStore is currently broken. There is a fix, but has a chance of getting your account blocked by Apple. Right now I suggest using siboot.
 TrollStore is coming soon for iOS 26.
 
-[Looking for apps I recommend? Click here!!] (./apps.md)
+[Looking for apps I recommend? Click here!!](./apps.md)
 
 ## Prerequisites
 
