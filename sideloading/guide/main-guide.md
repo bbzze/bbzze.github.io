@@ -1,12 +1,17 @@
 
 # Getting Started on iOS Sideloading (markdown edition)
+
 This took me so long to START making, maybe like 10000x longer than actually writing and researching for it lol
 
 Before anything, please check if your device + OS version supports TrollStore (iOS 17.0 and below). If they do, just use that instead. It’s infinitely better. This guide is meant for those who can’t get TrollStore. [Click here for the TrollStore guide.](https://ios.cfw.guide/installing-trollstore/)
 
 SideStore is currently broken. There is a fix, but has a chance of getting your account blocked by Apple. Right now I suggest using siboot.
+TrollStore is coming soon for iOS 26.
+
+[Looking for apps I recommend? Click here!!] (./apps.md)
 
 ## Prerequisites
+
 - An Apple Account
 - A Windows/Mac/Linux/Android device [(iOS 26 and below)](#ios-26-and-below)
 - [WireGuard from the App Store](https://apps.apple.com/app/id1441195209) (default choice for the loopback VPN)
@@ -89,7 +94,7 @@ Technically this is what [LiveContainer](./livecontainer.md) is for. If you are 
 - [SparseBox/SparseRestore (iOS 17 - 18.1b4)](https://github.com/khanhduytran0/SparseBox/releases/)
 - [lara (DarkSword) (iOS 17 - 18.7.1, 26.0.x)](https://github.com/rooootdev/lara)
 - [lara-f2 (Terminus) (iOS 27.0 - 27.2.1)](https://github.com/Ping-2o/lara-f2)
--  PAYING APPLE 99 USD FOR A PAID DEV CERTIFICATE
+-  PAYING APPLE 99 USD A YEAR FOR A PAID DEV CERTIFICATE
 
 Do note that darksword and terminus are kernel exploits and may fucking obliterate your device if you decide to go monkey mode with them (happened to my ipad WITHOUT GOING MONKEY MODE)
 
