@@ -40,5 +40,6 @@ To manually enable JIT on an app,
 2. Enable “Launch with JIT”
 3. Assign the script to use to enable JIT. 
 	>Usually the app’s own script can be found inside the app bundle or in their repo. If unsure, just select universal.js in StikDebug’s folder.
+
 ___
 🌙
